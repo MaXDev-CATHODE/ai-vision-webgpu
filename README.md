@@ -75,3 +75,7 @@ Projekt udostępniony na licencji MIT. Możesz go dowolnie modyfikować i używa
 ### Autor
 
 **MaXDev-CATHODE** - [GitHub](https://github.com/MaXDev-CATHODE)
+
+---
+
+Built by **Sentinel Audit Systems** — engineering studio for web apps, integrations and automation: [sentinel-systems.pl/en](https://sentinel-systems.pl/en/)
