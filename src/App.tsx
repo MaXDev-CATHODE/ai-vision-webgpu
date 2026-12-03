@@ -162,6 +162,18 @@ function App() {
             </div>
           </div>
         )}
+
+        {!isFullscreen && (
+          <p className="text-center text-xs text-slate-500 mt-6">
+            Realizacja demo:{' '}
+            <a
+              href="https://sentinel-systems.pl/uslugi/integracje/"
+              className="text-slate-400 hover:text-slate-200 underline underline-offset-2 transition-colors"
+            >
+              Sentinel Audit Systems — aplikacje webowe i integracje
+            </a>
+          </p>
+        )}
       </div>
     </div>
   );
